@@ -1,0 +1,20 @@
+SONIC JAVA MODS - como gerar o APK (sem saber programar)
+
+1. Instale o Android Studio (gratis): developer.android.com/studio
+2. Descompacte este ZIP. No Android Studio: File > Open > escolha a pasta SonicJavaMods.
+3. Espere a "sincronizacao" terminar (ele baixa tudo sozinho, precisa de internet).
+4. Menu: Build > Build App Bundle(s) / APK(s) > Build APK(s).
+5. Quando acabar, clique em "locate": o arquivo app-debug.apk e o seu app. Mande para o celular e instale.
+
+COMO USAR O APP
+- "Escolher pasta de mods": a pasta onde o seu jogo le os mods.
+- "Instalar mod de um ZIP": escolhe um ZIP do celular e extrai na pasta.
+- Workshop: cole o link de um arquivo JSON (veja workshop-exemplo.json) e instale os mods da lista.
+- "Abrir Sonic 1": abre o jogo que voce ja tem instalado.
+
+OBSERVACOES
+- O app NAO contem nenhum arquivo da Sega. O conteudo dos ZIPs (script de pulo duplo, texturas)
+  precisa estar no formato que o motor do seu jogo espera.
+- No Android 11 ou mais novo, o Android bloqueia escolher a pasta Android/data de outros apps.
+  Se o seu jogo so le mods de la, sera preciso outra solucao.
+- Este projeto nao foi compilado nem testado por mim: pode ser preciso ajustar algo no primeiro build.
